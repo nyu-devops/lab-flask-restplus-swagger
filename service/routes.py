@@ -1,5 +1,5 @@
 ######################################################################
-# Copyright 2016, 2022 John J. Rofrano. All Rights Reserved.
+# Copyright 2016, 2026 John J. Rofrano. All Rights Reserved.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -49,7 +49,7 @@ api = Api(
     description="This is a sample server Pet store server.",
     default="pets",
     default_label="Pet shop operations",
-    doc="/apidocs",  # default also could use doc='/apidocs/'
+    doc="/apidocs",  # the default
     authorizations=authorizations,
     prefix="/api",
 )
